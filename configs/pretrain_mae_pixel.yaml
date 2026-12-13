@@ -1,0 +1,12 @@
+method: "mae_pixel"
+mask_ratio: 0.50
+epochs: 25
+batch_size: 128
+lr: 0.001
+min_lr: 0.00001
+warmup_epochs: 3
+weight_decay: 0.05
+seed: 42
+data_dir: "data/cifar10"
+output_dir: "results"
+exp_name: "mae_pixel_mask50"

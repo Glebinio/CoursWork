@@ -1,0 +1,13 @@
+method: "ijepa"
+mask_ratio: 0.75
+ema_momentum: 0.996
+epochs: 25
+batch_size: 128
+lr: 0.001
+min_lr: 0.00001
+warmup_epochs: 3
+weight_decay: 0.05
+seed: 42
+data_dir: "data/cifar10"
+output_dir: "results"
+exp_name: "jepa_mask75"
