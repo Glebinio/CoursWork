@@ -2,7 +2,6 @@
 __pycache__/
 data/
 outputs/
-results/
 _ep40_logs/
 *.pt
 *.pth

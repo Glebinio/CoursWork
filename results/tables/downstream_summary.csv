@@ -1,0 +1,25 @@
+method,labels_per_class,mean_acc,std_acc
+Supervised ViT (scratch),10,27.0,0.9
+Supervised ViT (scratch),50,35.6,1.0
+Supervised ViT (scratch),200,45.8,0.5
+MAE (pixel 50%),10,26.1,0.1
+MAE (pixel 50%),50,30.1,0.2
+MAE (pixel 50%),200,32.7,0.0
+I-JEPA (25% mask EMA 0.996),10,33.7,0.1
+I-JEPA (25% mask EMA 0.996),50,38.0,0.3
+I-JEPA (25% mask EMA 0.996),200,41.8,0.1
+I-JEPA (50% mask EMA 0.996),10,32.9,0.5
+I-JEPA (50% mask EMA 0.996),50,38.8,0.3
+I-JEPA (50% mask EMA 0.996),200,43.3,0.1
+I-JEPA (75% mask EMA 0.996),10,33.6,0.2
+I-JEPA (75% mask EMA 0.996),50,39.7,0.3
+I-JEPA (75% mask EMA 0.996),200,45.1,0.1
+I-JEPA (50% mask EMA 0.990),10,33.6,0.1
+I-JEPA (50% mask EMA 0.990),50,39.4,0.1
+I-JEPA (50% mask EMA 0.990),200,44.4,0.1
+I-JEPA (50% mask EMA 0.999),10,35.4,0.1
+I-JEPA (50% mask EMA 0.999),50,40.4,0.1
+I-JEPA (50% mask EMA 0.999),200,45.3,0.1
+I-JEPA (50% EMA 0.999) Fine-Tune,10,37.8,0.4
+I-JEPA (50% EMA 0.999) Fine-Tune,50,44.2,0.3
+I-JEPA (50% EMA 0.999) Fine-Tune,200,52.1,0.2
